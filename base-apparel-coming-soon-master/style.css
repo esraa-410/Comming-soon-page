@@ -1,0 +1,121 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Josefin Sans', Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+
+}
+
+.text {
+  flex: 1;
+  padding: 150px;
+  background: linear-gradient(to bottom, #fff, #fff0f0);
+}
+
+.logo {
+  width: 170px;
+  margin-bottom: 100px;
+  margin-top: -140px;
+ 
+  
+}
+
+h1 {
+  font-size: 50px;
+  letter-spacing: 15px;
+  line-height: 1.2;
+  color: rgb(59, 58, 58);
+}
+
+.one {
+  color: hsl(0, 36%, 70%);
+  font-weight: 300;
+}
+
+p {
+  margin-top: 20px;
+  color: hsl(0, 36%, 70%);
+  line-height: 1.6;
+}
+
+
+form {
+  margin-top: 30px;
+  position: relative;
+}
+
+input {
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 30px;
+  border: 1px solid hsl(0, 36%, 70%);
+  outline: none;
+}
+
+button {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  bottom: 5px;
+  padding: 0 25px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #f8bfbf, #ee8c8c);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+  display: block;
+}
+
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .text {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 35px;
+  }
+
+  .image {
+    height: 300px;
+    background-image: url("hero-mobile.jpg");
+    order: -1; 
+  }
+
+  form {
+    max-width: 300px;
+    margin: 20px auto;
+  }
+}
